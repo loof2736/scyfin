@@ -604,6 +604,12 @@ html:has(#reactRoot main) {
     &.layout-desktop .detailPagePrimaryContainer:has(.detailImageContainer .card.portraitCard) .infoWrapper {
         padding-left: calc(18.3vw + 6.6% + 12px) !important;
     }
+
+    /* Reserve the media image's full height so it can't overlap the cast list on wide screens.
+       Jellyfin pairs margin-bottom with its own negative top offset, so it must match the top set below. */
+    &.layout-desktop .detailImageContainer .card {
+        margin-bottom: 1.8em !important;
+    }
 }
 
 /* Pre-v12 */
